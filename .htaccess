@@ -1,0 +1,11 @@
+RewriteEngine On
+
+# remove the .php extension 
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(([^/]+/)*[^.]+)$ $1.php [L]
+
+# redirect from .php to less php
+#RewriteCond %{THE_REQUEST} ^[A-Z]+\ /([^/]+/)*[^.#?\ ]+\.php([#?][^\ ]*)?\ HTTP/
+#RewriteRule ^(([^/]+/)*[^.]+)\.php http://localhost/InventoryMangement/$1 [R=301,L]
+
+ErrorDocument 404 http://localhost/InventoryMangement/404.php

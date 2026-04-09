@@ -1,0 +1,32 @@
+/*
+Theme Name: Fuseki Child
+Theme URI: 
+Author: W3plan Technologies
+Author URI: http://ci-wp.com/
+Description: A Fuseki child theme for CI-WP platform
+Version: 1.0.0
+Template: fuseki
+License: GNU General Public License v3
+License URI: http://www.gnu.org/licenses/gpl-3.0.html
+Text Domain: fuseki-child
+Tags: accessibility-ready, custom-header, custom-menu, featured-images, flexible-header, post-formats, rtl-language-support, threaded-comments, translation-ready, grid-layout
+*/
+
+*  {
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+
+.hero {
+    width: auto;
+    height:auto;
+}
+
+.custom-dashicon {
+    font-size: 2em;
+}
+
+@media all and (max-width: 880px) {
+  .custom-logo {display:none;}
+  .search-form {display:none;}
+  #homeicon1, #homeicon2, #homeicon3, #homeicon4, #homeicon5, #homeicon6, #homeicon7, #homeicon8 {display:none;}
+}
